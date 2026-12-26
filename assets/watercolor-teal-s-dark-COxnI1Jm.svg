@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="90" viewBox="0 0 120 90">
+  <filter id="b" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="2"/>
+  </filter>
+  <radialGradient id="g1" cx="42%" cy="36%" r="65%">
+    <stop offset="0" stop-color="#5cc8b8" stop-opacity="0.08"/>
+    <stop offset=".65" stop-color="#5cc8b8" stop-opacity="0.2"/>
+    <stop offset="1" stop-color="#5cc8b8" stop-opacity="0.55"/>
+  </radialGradient>
+  <ellipse cx="72" cy="51.7" rx="17" ry="15.3" fill="#000" fill-opacity="0.35" filter="url(#b)"/>
+  <ellipse cx="70" cy="48" rx="17" ry="15.8" fill="url(#g1)" stroke="#5cc8b8" stroke-opacity="0.5" stroke-width="1"/>
+  <ellipse cx="63.5" cy="40.9" rx="4.4" ry="2.4" transform="rotate(-35 63.5 40.9)" fill="#fff" fill-opacity="0.45"/>
+  <ellipse cx="73.1" cy="57.9" rx="6.8" ry="2" fill="#fff" fill-opacity="0.1575"/>
+  <radialGradient id="g2" cx="42%" cy="36%" r="65%">
+    <stop offset="0" stop-color="#5cc8b8" stop-opacity="0.08"/>
+    <stop offset=".65" stop-color="#5cc8b8" stop-opacity="0.2"/>
+    <stop offset="1" stop-color="#5cc8b8" stop-opacity="0.55"/>
+  </radialGradient>
+  <ellipse cx="38.7" cy="65.3" rx="6" ry="5.4" fill="#000" fill-opacity="0.35" filter="url(#b)"/>
+  <ellipse cx="38" cy="64" rx="6" ry="5.6" fill="url(#g2)" stroke="#5cc8b8" stroke-opacity="0.5" stroke-width="1"/>
+  <ellipse cx="35.7" cy="61.5" rx="1.6" ry="0.8" transform="rotate(-35 35.7 61.5)" fill="#fff" fill-opacity="0.45"/>
+  <ellipse cx="39.1" cy="67.5" rx="2.4" ry="0.7" fill="#fff" fill-opacity="0.1575"/>
+  <radialGradient id="g3" cx="42%" cy="36%" r="65%">
+    <stop offset="0" stop-color="#5cc8b8" stop-opacity="0.08"/>
+    <stop offset=".65" stop-color="#5cc8b8" stop-opacity="0.2"/>
+    <stop offset="1" stop-color="#5cc8b8" stop-opacity="0.55"/>
+  </radialGradient>
+  <ellipse cx="96.5" cy="22.9" rx="4" ry="3.6" fill="#000" fill-opacity="0.35" filter="url(#b)"/>
+  <ellipse cx="96" cy="22" rx="4" ry="3.7" fill="url(#g3)" stroke="#5cc8b8" stroke-opacity="0.5" stroke-width="1"/>
+  <ellipse cx="94.5" cy="20.3" rx="1" ry="0.6" transform="rotate(-35 94.5 20.3)" fill="#fff" fill-opacity="0.45"/>
+  <ellipse cx="96.7" cy="24.3" rx="1.6" ry="0.5" fill="#fff" fill-opacity="0.1575"/>
+</svg>

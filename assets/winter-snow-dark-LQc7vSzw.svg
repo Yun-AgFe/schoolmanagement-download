@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <circle cx="116" cy="138" r="2.2" fill="#ffffff" fill-opacity="0.47"/>
+  <circle cx="37" cy="218" r="2.1" fill="#ffffff" fill-opacity="0.50"/>
+  <circle cx="46" cy="177" r="2.3" fill="#ffffff" fill-opacity="0.47"/>
+  <circle cx="228" cy="212" r="1.8" fill="#ffffff" fill-opacity="0.58"/>
+  <circle cx="25" cy="9" r="2.3" fill="#ffffff" fill-opacity="0.49"/>
+  <circle cx="169" cy="62" r="2.1" fill="#ffffff" fill-opacity="0.66"/>
+  <circle cx="70" cy="42" r="2.0" fill="#ffffff" fill-opacity="0.41"/>
+  <circle cx="55" cy="134" r="2.2" fill="#ffffff" fill-opacity="0.67"/>
+  <circle cx="67" cy="220" r="1.2" fill="#ffffff" fill-opacity="0.39"/>
+  <circle cx="65" cy="107" r="1.0" fill="#ffffff" fill-opacity="0.46"/>
+  <circle cx="89" cy="137" r="1.1" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="214" cy="235" r="1.9" fill="#ffffff" fill-opacity="0.71"/>
+  <circle cx="140" cy="34" r="1.0" fill="#ffffff" fill-opacity="0.39"/>
+  <circle cx="218" cy="168" r="2.3" fill="#ffffff" fill-opacity="0.39"/>
+  <circle cx="153" cy="116" r="2.0" fill="#ffffff" fill-opacity="0.53"/>
+  <circle cx="240" cy="18" r="1.7" fill="#ffffff" fill-opacity="0.73"/>
+  <circle cx="216" cy="177" r="2.0" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="220" cy="84" r="1.9" fill="#ffffff" fill-opacity="0.80"/>
+  <circle cx="209" cy="100" r="2.1" fill="#ffffff" fill-opacity="0.79"/>
+  <circle cx="137" cy="150" r="1.5" fill="#ffffff" fill-opacity="0.65"/>
+  <circle cx="146" cy="19" r="1.9" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="211" cy="175" r="1.5" fill="#ffffff" fill-opacity="0.73"/>
+  <path d="M137.0 107.5L143.2 109.4M137.0 107.5L138.4 113.9M137.0 107.5L132.2 111.9M137.0 107.5L130.8 105.6M137.0 107.5L135.6 101.2M137.0 107.5L141.8 103.1" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M32.6 172.5L36.5 173.8M32.6 172.5L33.5 176.5M32.6 172.5L29.6 175.3M32.6 172.5L28.7 171.3M32.6 172.5L31.7 168.6M32.6 172.5L35.6 169.8" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M141.3 116.0L145.8 117.4M141.3 116.0L142.3 120.6M141.3 116.0L137.8 119.2M141.3 116.0L136.8 114.6M141.3 116.0L140.2 111.4M141.3 116.0L144.7 112.8" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M161.7 119.4L167.2 121.1M161.7 119.4L162.9 125.1M161.7 119.4L157.4 123.4M161.7 119.4L156.1 117.7M161.7 119.4L160.4 113.7M161.7 119.4L165.9 115.5" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M208.3 68.7L212.2 69.9M208.3 68.7L209.2 72.7M208.3 68.7L205.3 71.5M208.3 68.7L204.4 67.5M208.3 68.7L207.4 64.8M208.3 68.7L211.3 66.0" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.1" stroke-linecap="round"/>
+</svg>
